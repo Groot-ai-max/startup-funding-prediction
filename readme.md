@@ -7,4 +7,5 @@ In this repo:
 * topfiftystartups.ipynb: Analyse the top 50 startups dataset and predict  startups prices using lasso and ridge regression.
 * model folder : contains  the trained model
 
-Click [here](https://mega.nz/file/1V9nHYoC#0Zw6mx9psN4y2vz0yEWGKLcq_3_WYAmUB8NVpZidrC8) for vedio.
+
+Click [here](https://mega.nz/file/1V9nHYoC#0Zw6mx9psN4y2vz0yEWGKLcq_3_WYAmUB8NVpZidrC8) for video.
